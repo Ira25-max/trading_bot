@@ -1,0 +1,4 @@
+2026-04-22 16:30:21,330 - INFO - Placing order: BTCUSDT BUY MARKET 0.01 None
+2026-04-22 16:30:22,370 - INFO - Order Response: {}
+2026-04-22 16:31:21,648 - INFO - Placing order: BTCUSDT SELL LIMIT 0.01 60000
+2026-04-22 16:31:22,479 - INFO - Order Response: {}
